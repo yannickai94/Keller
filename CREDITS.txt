@@ -1,0 +1,11 @@
+KELLER – Sample-Quellen und Lizenzen
+
+Grand Piano: Salamander Grand Piano V3, Alexander Holm – CC-BY 3.0
+  (über github.com/Tonejs/audio)
+E-Piano, Orgeln, Strings, Synth Strings, Warm Pad, Choir: FluidR3 GM Soundfont, Frank Wen – CC-BY 3.0
+  (gerendert von github.com/gleitz/midi-js-soundfonts)
+TR-909 Detroit / TR-909 SP-1200: F9 Audio Gratis-909-Kits (über github.com/oramics/sampled)
+EMT-140 Plate Impulsantwort: Greg Hopkins – Creative Commons Attribution
+Hall-Impulsantwort "Large Wide Echo Hall": Voxengo – lizenzfrei nutzbar, nicht verkaufbar
+
+Alle Samples wurden für KELLER gekürzt, normalisiert und gebündelt.
